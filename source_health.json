@@ -1,6 +1,6 @@
 {
   "utm": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "alerted": false
   },
   "agr": {
@@ -28,7 +28,7 @@
     "alerted": false
   },
   "atlas": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "alerted": false
   },
   "css": {
@@ -40,8 +40,8 @@
     "alerted": false
   },
   "sa": {
-    "consecutive_failures": 1,
-    "alerted": false
+    "consecutive_failures": 2,
+    "alerted": true
   },
   "gerecruit": {
     "consecutive_failures": 0,
